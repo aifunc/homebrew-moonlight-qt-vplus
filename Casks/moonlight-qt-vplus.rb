@@ -1,8 +1,8 @@
 cask "moonlight-qt-vplus" do
-  version "6.5.9"
-  sha256 "6203b08ac4427a549d0ccc58e1841e7b4787ddf5c7f93dd671057256a0fa51b1"
+  version "6.5.10"
+  sha256 "761438dbcfedbf48057cc77b41b55bf7405c9dd1a393fce875bb986b9f9a76eb"
 
-  url "https://github.com/qiin2333/moonlight-qt/releases/download/v6.5.9/Moonlight-VPlus-6.5.9-arm64.dmg"
+  url "https://github.com/qiin2333/moonlight-qt/releases/download/v6.5.10/Moonlight-VPlus-6.5.10-universal.dmg"
   name "Moonlight Qt V+"
   desc "Modified Moonlight game streaming client (qiin2333 fork)"
   homepage "https://github.com/qiin2333/moonlight-qt"
